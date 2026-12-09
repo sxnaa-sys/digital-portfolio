@@ -382,10 +382,6 @@ main > .section + .section,
   font-weight: 700;
   margin-bottom: 0.2rem;
 }
-.staff-preview {
-  max-width: 21rem;
-  margin-top: 0.55rem;
-}
 .project-image img {
   width: 100%;
   border: 1px solid var(--rule);

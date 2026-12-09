@@ -26,7 +26,6 @@ const assets = [
   "assets/fonts/OFL.txt",
   "assets/social-preview.png",
   "assets/projects/rent-a-ride-catalog.webp",
-  "assets/projects/manito-health-staff-navigation.webp",
 ];
 
 async function hasAsset(asset) {
