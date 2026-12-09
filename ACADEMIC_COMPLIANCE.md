@@ -32,7 +32,7 @@ Reviewed against the two-page STI College Legazpi **My Digital Portfolio** cours
 - The direct email link targets the supplied email address and relies on the visitor’s configured mail application. Navigation and portfolio content also loaded with JavaScript disabled.
 - Automated axe checks reported no violations in either theme at 390 and 1440 px. This is a local scan of the portfolio.
 - Local Lighthouse scores for performance, accessibility, best practices, and SEO were 97/100/100/100 on mobile and 100/100/100/100 on desktop.
-- The production artifact excludes the courseware PDF, original résumé, private checklist, and Manito Health source. The one-page tagged public résumé PDF was reviewed for private contact fields.
+- The production artifact excludes the courseware PDF, private checklist, and Manito Health source. The public résumé is the original one-page PDF supplied by the owner for publication, including the contact details printed in that file.
 - Firefox passed a fresh-profile smoke test at 320, 390, and 1440 px, including the project anchor and refresh. The rental screenshot link opened the corresponding WebP in Chromium. The résumé returned a valid PDF.
 
 ## Production verification
