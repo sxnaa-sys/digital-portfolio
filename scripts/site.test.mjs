@@ -12,13 +12,21 @@ test("publishes the full navigation and a 100–150 word introduction", () => {
   );
   assert.deepEqual(targets, [
     "home",
+    "projects",
     "about",
     "skills",
-    "projects",
     "experience",
     "achievements",
     "contact",
   ]);
+  assert.deepEqual(
+    [
+      ...page.matchAll(
+        /id="(home|projects|about|skills|experience|achievements|contact)"/g,
+      ),
+    ].map((match) => match[1]),
+    targets,
+  );
   for (const target of targets)
     assert.equal(
       [...page.matchAll(new RegExp(`id="${target}"`, "g"))].length,
@@ -31,6 +39,14 @@ test("publishes the full navigation and a 100–150 word introduction", () => {
     `Introduction has ${wordCount} words`,
   );
   assert.equal([...page.matchAll(/<h1[ >]/g)].length, 1);
+  const summary = page
+    .match(/<p class="summary">([^<]+)/)[1]
+    .trim()
+    .split(/\s+/).length;
+  assert.ok(
+    summary >= 30 && summary <= 50,
+    `Hero summary has ${summary} words`,
+  );
   assert.match(page, /href="mailto:daguiso\.ian@gmail\.com"/);
 });
 

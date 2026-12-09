@@ -22,8 +22,11 @@ const assets = [
   "theme.js",
   "main.js",
   "assets/favicon.png",
+  "assets/fonts/plus-jakarta-sans.woff2",
+  "assets/fonts/OFL.txt",
   "assets/social-preview.png",
   "assets/projects/rent-a-ride-catalog.webp",
+  "assets/projects/manito-health-staff-navigation.webp",
 ];
 
 async function hasAsset(asset) {
@@ -40,8 +43,8 @@ const profile = "assets/profile/profile.webp";
 if (await hasAsset(profile)) {
   assets.push(profile);
   page = page.replace(
-    '<div class="portrait" aria-hidden="true"><span>MID</span></div>',
-    `<div class="portrait"><img src="./${profile}" alt="Portrait of Mark Ian Daguiso"></div>`,
+    "<!-- profile-portrait -->",
+    `<img class="portrait" src="./${profile}" width="768" height="768" alt="Portrait of Mark Ian Daguiso">`,
   );
 }
 
@@ -111,7 +114,10 @@ if (siteUrl) {
   );
 }
 
-page = page.replace(/<!-- (?:site-url|resume-link|rental-repository) -->/g, "");
+page = page.replace(
+  /<!-- (?:site-url|resume-link|rental-repository|profile-portrait) -->/g,
+  "",
+);
 await rm(output, { recursive: true, force: true });
 await mkdir(output, { recursive: true });
 await writeFile(new URL("index.html", output), page);

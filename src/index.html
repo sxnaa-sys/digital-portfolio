@@ -41,84 +41,241 @@
     <a class="skip" href="#main">Skip to content</a>
     <header class="top">
       <div class="wrap header-inner">
-        <a class="brand" href="#home"
-          ><span class="mark" aria-hidden="true">MD</span> Mark Ian Daguiso</a
+        <a class="brand" href="#home">Mark Ian Daguiso</a>
+        <button
+          class="icon-button"
+          id="menu-toggle"
+          type="button"
+          aria-label="Open menu"
+          aria-controls="navigation"
+          aria-expanded="false"
+          hidden
         >
-        <div class="header-actions">
-          <button
-            class="icon-button"
-            id="theme-toggle"
-            type="button"
-            aria-label="Dark theme"
-            aria-pressed="false"
-            hidden
-          >
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M20.9 13.35A9 9 0 0 1 10.65 3.1 9 9 0 1 0 20.9 13.35Z" />
-            </svg>
-          </button>
-          <button
-            class="icon-button"
-            id="menu-toggle"
-            type="button"
-            aria-label="Open menu"
-            aria-controls="navigation"
-            aria-expanded="false"
-            hidden
-          >
-            <svg viewBox="0 0 24 24" aria-hidden="true">
-              <path d="M4 6h16M4 12h16M4 18h16" />
-            </svg>
-          </button>
-        </div>
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M4 6h16M4 12h16M4 18h16" />
+          </svg>
+        </button>
         <nav id="navigation" aria-label="Main navigation">
           <a href="#home">Home</a>
+          <a href="#projects">Work</a>
           <a href="#about">About</a>
           <a href="#skills">Skills</a>
-          <a href="#projects">Projects</a>
           <a href="#experience">Experience</a>
           <a href="#achievements">Achievements</a>
           <a href="#contact">Contact</a>
         </nav>
+        <button
+          class="icon-button"
+          id="theme-toggle"
+          type="button"
+          aria-label="Dark theme"
+          aria-pressed="false"
+          hidden
+        >
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M20.9 13.35A9 9 0 0 1 10.65 3.1 9 9 0 1 0 20.9 13.35Z" />
+          </svg>
+        </button>
       </div>
     </header>
 
     <main id="main" tabindex="-1">
       <section id="home" class="wrap hero" aria-labelledby="name">
-        <div>
-          <p class="eyebrow">Aspiring Software Engineer</p>
-          <h1 id="name">Mark Ian<br />Daguiso<span>.</span></h1>
-          <p class="lead">Full-Stack Developer &amp; BSIT Student</p>
-          <p class="school">STI College Legazpi</p>
-          <p class="intro">
-            I’m a fourth-year Bachelor of Science in Information Technology
-            student at STI College Legazpi. I enjoy building software that makes
-            everyday tasks easier and learning what it takes to keep that
-            software reliable and secure. In my rental capstone, I worked on
-            vehicle bookings, date-conflict validation, and a MySQL database.
-            For a course project, I built a C# desktop application to track
-            inventory with MongoDB. I’m now developing a healthcare services
-            management system with my capstone group. These projects have taught
-            me to start with how people actually use a system, think through
-            what can go wrong, and explain my decisions to others. I’m looking
-            for opportunities to grow as a software engineer and contribute to
-            useful, dependable applications.
+        <div class="hero-copy">
+          <h1 id="name">Mark Ian Daguiso</h1>
+          <p class="role">Aspiring Software Engineer</p>
+          <p class="school">
+            Full-Stack Developer · BSIT Student at STI College Legazpi
           </p>
-          <div class="actions">
-            <a class="button primary" href="#projects">View Projects</a>
-            <a class="button" href="#contact">Contact Me</a>
-            <a class="text-link" href="https://github.com/sxnaa-sys">GitHub</a>
-            <!-- resume-link -->
+          <p class="summary">
+            I build full-stack web applications and desktop tools through my
+            BSIT coursework. I’m interested in how database design, validation,
+            and access control make software more dependable, and I’m applying
+            those interests to my group’s healthcare capstone.
+          </p>
+          <div class="hero-links">
+            <div class="actions">
+              <a class="button primary" href="#projects">View my work</a>
+              <a class="button secondary" href="#contact">Get in touch</a>
+            </div>
+            <div class="supporting-links">
+              <a class="text-link" href="https://github.com/sxnaa-sys"
+                >GitHub</a
+              >
+              <!-- resume-link -->
+            </div>
           </div>
         </div>
-        <aside class="identity" aria-label="Profile">
-          <div class="portrait" aria-hidden="true"><span>MID</span></div>
-          <div class="identity-caption">
-            <span>BASED IN</span>
-            <strong>Manito, Albay, Philippines</strong>
-          </div>
-        </aside>
+        <figure class="identity">
+          <!-- profile-portrait -->
+          <figcaption>Manito, Albay, Philippines</figcaption>
+        </figure>
       </section>
+
+      <section class="wrap introduction" aria-labelledby="introduction-title">
+        <h2 id="introduction-title">Introduction</h2>
+        <p class="intro">
+          I’m a fourth-year Bachelor of Science in Information Technology
+          student at STI College Legazpi. I enjoy building software that makes
+          everyday tasks easier and learning what it takes to keep that software
+          reliable and secure. In my rental capstone, I worked on vehicle
+          bookings, date-conflict validation, and a MySQL database. For a course
+          project, I built a C# desktop application to track inventory with
+          MongoDB. I’m now developing a healthcare services management system
+          with my capstone group. These projects have taught me to start with
+          how people actually use a system, think through what can go wrong, and
+          explain my decisions to others. I’m looking for opportunities to grow
+          as a software engineer and contribute to useful, dependable
+          applications.
+        </p>
+      </section>
+
+      <div class="work-surface">
+        <section
+          id="projects"
+          class="wrap section"
+          aria-labelledby="projects-title"
+        >
+          <h2 id="projects-title">Selected work</h2>
+          <div class="work-list">
+            <article class="project project-text">
+              <div class="project-body">
+                <p class="project-meta">
+                  Group capstone / 2026 / In development
+                </p>
+                <h3>Manito Health Services Management System</h3>
+
+                <p>
+                  I develop and document features for Manito Health, my group’s
+                  academic prototype for local healthcare services.
+                </p>
+                <ul class="tags" aria-label="Technologies">
+                  <li>React.js</li>
+                  <li>Tailwind CSS</li>
+                  <li>Node.js</li>
+                  <li>Express.js</li>
+                  <li>MongoDB</li>
+                </ul>
+                <figure class="project-image staff-preview">
+                  <img
+                    src="./assets/projects/manito-health-staff-navigation.webp"
+                    width="480"
+                    height="437"
+                    loading="lazy"
+                    alt="Manito Health administrator menu showing patient records, doctors, and healthcare services"
+                  />
+                  <figcaption>
+                    Administrator navigation from the development build.
+                    <a
+                      href="./assets/projects/manito-health-staff-navigation.webp"
+                      >View Manito Health screenshot</a
+                    >
+                  </figcaption>
+                </figure>
+              </div>
+              <dl class="project-details">
+                <div>
+                  <dt>Implemented in development</dt>
+                  <dd>
+                    Patient, Doctor, and Administrator portals, English and
+                    Filipino support, staff authenticator-app verification in
+                    the pilot, role and record access checks, and audit logging.
+                  </dd>
+                </div>
+                <div>
+                  <dt>Scope</dt>
+                  <dd>
+                    The project is in development and uses synthetic data for
+                    testing.
+                  </dd>
+                </div>
+                <div>
+                  <dt>Skills and reflection</dt>
+                  <dd>
+                    Full-stack development, MongoDB, authentication, and
+                    teamwork. I learned to check access to individual records as
+                    well as the user’s role.
+                  </dd>
+                </div>
+              </dl>
+            </article>
+            <article class="project project-visual">
+              <div class="project-body">
+                <p class="project-meta">Capstone demonstration / 2025–2026</p>
+                <h3>Car and Motorcycle Booking and Rental System</h3>
+
+                <p>
+                  I built features for browsing vehicles, choosing rental dates,
+                  and requesting bookings. I added overlapping-date validation
+                  and an administration dashboard for approving and tracking
+                  rentals through return.
+                </p>
+                <ul class="tags" aria-label="Technologies">
+                  <li>React.js</li>
+                  <li>Node.js</li>
+                  <li>MySQL</li>
+                </ul>
+                <!-- rental-repository -->
+              </div>
+              <figure class="project-image">
+                <img
+                  src="./assets/projects/rent-a-ride-catalog.webp"
+                  width="1250"
+                  height="583"
+                  loading="lazy"
+                  alt="Rent-A-Ride Albay vehicle catalog with filters and listings for two cars and a motorcycle"
+                />
+                <figcaption>
+                  Vehicle catalog from the capstone demonstration.
+                  <a href="./assets/projects/rent-a-ride-catalog.webp"
+                    >View rental screenshot</a
+                  >
+                </figcaption>
+              </figure>
+              <p class="rental-reflection">
+                <strong>Skills and reflection.</strong> Designing the normalized
+                MySQL schema and connecting it to booking validation showed me
+                how to enforce a business rule across the application and its
+                data model.
+              </p>
+            </article>
+            <article class="project project-text">
+              <div class="project-body">
+                <p class="project-meta">Course final project / 2025</p>
+                <h3>Inventory and Stock Management System</h3>
+
+                <p>
+                  I built a C# desktop application with MongoDB for managing
+                  product records and tracking stock-in and stock-out entries.
+                </p>
+                <ul class="tags" aria-label="Technologies">
+                  <li>C#</li>
+                  <li>MongoDB</li>
+                  <li>Visual Studio</li>
+                </ul>
+              </div>
+              <dl class="project-details">
+                <div>
+                  <dt>What I built</dt>
+                  <dd>
+                    Product creation, editing, and deletion, input validation,
+                    and a stock dashboard showing quantities and product
+                    details.
+                  </dd>
+                </div>
+                <div>
+                  <dt>Skills and reflection</dt>
+                  <dd>
+                    CRUD, data validation, and dashboard development. Presenting
+                    the application to instructors and classmates helped me
+                    explain how the workflow and database fit together.
+                  </dd>
+                </div>
+              </dl>
+            </article>
+          </div>
+        </section>
+      </div>
 
       <div class="band">
         <section
@@ -135,14 +292,17 @@
               programming, database design, and web development through hands-on
               projects.
             </p>
-            <p>
-              I’m drawn to the parts of software development where application
-              behavior meets data and security. Designing a booking workflow
-              made me think about how to handle overlapping requests. Working
-              with my healthcare capstone group has made me more attentive to
-              how we document decisions and define what each user should be able
-              to access.
-            </p>
+            <div class="about-interests">
+              <h3>Interests Beyond the Classroom</h3>
+              <p>
+                I keep up with emerging technologies in software development and
+                enjoy learning how applications are put together. I’m especially
+                interested in system architecture, database management, and
+                application security. My capstone projects have given me
+                practical questions to explore, from preventing overlapping
+                bookings to deciding which records each user can access.
+              </p>
+            </div>
             <p>
               My strengths are problem-solving and teamwork. As I move toward a
               software engineering role, I want to strengthen my testing habits,
@@ -153,183 +313,61 @@
         </section>
       </div>
 
-      <section id="skills" class="wrap section" aria-labelledby="skills-title">
+      <section
+        id="skills"
+        class="wrap section split"
+        aria-labelledby="skills-title"
+      >
         <h2 id="skills-title">Skills and competencies</h2>
-        <div class="skills-grid">
-          <article>
-            <h3>Programming languages</h3>
-            <p>JavaScript, Java, Python, C#, SQL</p>
-          </article>
-          <article>
-            <h3>Frontend development</h3>
-            <p>HTML, CSS, React.js, Tailwind CSS</p>
-          </article>
-          <article>
-            <h3>Backend development</h3>
-            <p>Node.js, Express.js</p>
-          </article>
-          <article>
-            <h3>Database management</h3>
-            <p>MySQL, MongoDB, database design, data validation</p>
-          </article>
-          <article>
-            <h3>Development tools</h3>
-            <p>Git, GitHub, Visual Studio</p>
-          </article>
-          <article>
-            <h3>Software development</h3>
-            <p>
-              Full-stack development, CRUD, input validation, authentication,
-              security, dashboards
-            </p>
-          </article>
-        </div>
-        <div class="soft-skills">
-          <article>
-            <h3>Problem-solving</h3>
-            <p>
-              I built a date-conflict check to catch rental requests that
-              overlap existing reservations.
-            </p>
-          </article>
-          <article>
-            <h3>Teamwork</h3>
-            <p>
-              I collaborate with my capstone group on the healthcare system and
-              contribute to the written documentation.
-            </p>
-          </article>
-        </div>
-      </section>
-
-      <div class="band">
-        <section
-          id="projects"
-          class="wrap section"
-          aria-labelledby="projects-title"
-        >
-          <h2 id="projects-title">Selected projects</h2>
-          <div class="project-grid">
-            <article class="project featured">
-              <div class="project-body">
-                <p class="project-meta">Group capstone · 2026</p>
-                <h3>Manito Health Services Management System</h3>
-                <p class="status">In development</p>
-                <p>
-                  As system developer, I build and document a healthcare
-                  services management prototype with my capstone group for the
-                  Manito context.
-                </p>
-                <ul class="tags" aria-label="Technologies">
-                  <li>React.js</li>
-                  <li>Tailwind CSS</li>
-                  <li>Node.js</li>
-                  <li>Express.js</li>
-                  <li>MongoDB</li>
-                </ul>
-              </div>
-              <dl class="project-details">
-                <div>
-                  <dt>Implemented in development</dt>
-                  <dd>
-                    Patient, Doctor, and Administrator portal work, English and
-                    Filipino support, authenticator-app verification for staff
-                    in the pilot, scoped role checks, and audit events.
-                  </dd>
-                </div>
-                <div>
-                  <dt>Scope</dt>
-                  <dd>
-                    Academic prototype with synthetic data. Institutional
-                    deployment and live operation remain outside the current
-                    scope.
-                  </dd>
-                </div>
-                <div>
-                  <dt>Skills and reflection</dt>
-                  <dd>
-                    Full-stack development, MongoDB, authentication, and
-                    teamwork. I learned to check access to individual records as
-                    well as the user’s role.
-                  </dd>
-                </div>
-              </dl>
+        <div class="competencies">
+          <div class="skills-grid">
+            <article>
+              <h3>Programming languages</h3>
+              <p>JavaScript, Java, Python, C#, SQL</p>
             </article>
-            <article class="project">
-              <figure class="project-image">
-                <img
-                  src="./assets/projects/rent-a-ride-catalog.webp"
-                  width="1250"
-                  height="583"
-                  loading="lazy"
-                  alt="Rent-A-Ride Albay vehicle catalog with filters and listings for two cars and a motorcycle"
-                />
-                <figcaption>
-                  Vehicle catalog from the capstone demonstration.
-                </figcaption>
-              </figure>
-              <div class="project-body">
-                <p class="project-meta">Capstone project · 2025–2026</p>
-                <h3>Car and Motorcycle Booking and Rental System</h3>
-                <p class="status">Capstone demonstration</p>
-                <p>
-                  I built features for browsing vehicles, choosing rental dates,
-                  and requesting bookings. I added overlapping-date validation
-                  and an administration dashboard for approving and tracking
-                  rentals through return.
-                </p>
-                <ul class="tags" aria-label="Technologies">
-                  <li>React.js</li>
-                  <li>Node.js</li>
-                  <li>MySQL</li>
-                </ul>
-                <p>
-                  <strong>Skills and reflection.</strong> Designing the
-                  normalized MySQL schema and connecting it to booking
-                  validation showed me how to enforce a business rule across the
-                  application and its data model.
-                </p>
-                <!-- rental-repository -->
-              </div>
+            <article>
+              <h3>Frontend development</h3>
+              <p>HTML, CSS, React.js, Tailwind CSS</p>
             </article>
-            <article class="project">
-              <div class="project-body">
-                <p class="project-meta">Academic project · 2025</p>
-                <h3>Inventory and Stock Management System</h3>
-                <p class="status">Course final project</p>
-                <p>
-                  I built a C# desktop application with MongoDB for managing
-                  product records and tracking stock-in and stock-out entries.
-                </p>
-                <ul class="tags" aria-label="Technologies">
-                  <li>C#</li>
-                  <li>MongoDB</li>
-                  <li>Visual Studio</li>
-                </ul>
-                <dl class="project-details compact">
-                  <div>
-                    <dt>What I built</dt>
-                    <dd>
-                      Product creation, editing, and deletion, input validation,
-                      and a stock dashboard showing quantities and product
-                      details.
-                    </dd>
-                  </div>
-                  <div>
-                    <dt>Skills and reflection</dt>
-                    <dd>
-                      CRUD, data validation, and dashboard development.
-                      Presenting the application to instructors and classmates
-                      helped me explain how the workflow and database fit
-                      together.
-                    </dd>
-                  </div>
-                </dl>
-              </div>
+            <article>
+              <h3>Backend development</h3>
+              <p>Node.js, Express.js</p>
+            </article>
+            <article>
+              <h3>Database management</h3>
+              <p>MySQL, MongoDB, database design, data validation</p>
+            </article>
+            <article>
+              <h3>Development tools</h3>
+              <p>Git, GitHub, Visual Studio</p>
+            </article>
+            <article>
+              <h3>Software development</h3>
+              <p>
+                Full-stack development, CRUD, input validation, authentication,
+                security, dashboards
+              </p>
             </article>
           </div>
-        </section>
-      </div>
+          <h3 class="soft-heading">Soft skills</h3>
+          <div class="soft-skills">
+            <article>
+              <h3>Problem-solving</h3>
+              <p>
+                I built a date-conflict check to catch rental requests that
+                overlap existing reservations.
+              </p>
+            </article>
+            <article>
+              <h3>Teamwork</h3>
+              <p>
+                I collaborate with my capstone group on the healthcare system
+                and contribute to the written documentation.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
 
       <section
         id="experience"
@@ -389,23 +427,24 @@
 
       <section
         id="contact"
-        class="wrap section"
+        class="wrap section split contact"
         aria-labelledby="contact-title"
       >
-        <div class="contact-card">
-          <h2 id="contact-title">Let’s connect</h2>
+        <h2 id="contact-title">Let’s connect.</h2>
+        <div class="contact-content">
           <p>
-            I’m open to conversations about software engineering opportunities,
-            academic projects, and what I can learn from your team.
+            I’m looking for entry-level software engineering opportunities. If
+            you’d like to discuss my projects or share a role, I’d be glad to
+            hear from you.
           </p>
           <p>Manito, Albay, Philippines</p>
           <div class="actions">
-            <a class="button primary" href="mailto:daguiso.ian@gmail.com"
+            <a class="email-link" href="mailto:daguiso.ian@gmail.com"
               >daguiso.ian@gmail.com</a
             >
-            <a class="button" href="https://github.com/sxnaa-sys">GitHub</a>
+            <a class="text-link" href="https://github.com/sxnaa-sys">GitHub</a>
             <a
-              class="button"
+              class="text-link"
               href="https://www.linkedin.com/in/mark-ian-daguiso/"
               >LinkedIn</a
             >
@@ -415,7 +454,8 @@
     </main>
 
     <footer class="wrap footer">
-      <span>Mark Ian Daguiso</span><a href="#home">Back to top</a>
+      <span>Mark Ian Daguiso · Software Engineering Portfolio</span
+      ><a href="#home">Back to top</a>
     </footer>
   </body>
 </html>
