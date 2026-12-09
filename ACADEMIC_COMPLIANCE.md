@@ -4,8 +4,8 @@ Reviewed against the two-page STI College Legazpi **My Digital Portfolio** cours
 
 | Academic requirement | Implementation location | Verification result | Remaining action |
 | --- | --- | --- | --- |
-| Use a digital portfolio platform with a public web link | GitHub Pages workflow | Configured locally. The intended public URL returned HTTP 404. | Approve and complete publication. |
-| Open in a standard browser without accounts or downloads | Static production artifact | Public-ready HTML with anchored navigation. Reading the page uses no sign-in or downloads. | Confirm anonymously at the deployed URL. |
+| Use a digital portfolio platform with a public web link | GitHub Pages workflow | Published on GitHub Pages and verified with an anonymous browser visit. | Submit the verified URL through eLMS. |
+| Open in a standard browser without accounts or downloads | Static production artifact | Verified anonymous production page access, including refresh at the Projects anchor. | — |
 | Name, profile picture, 100–150-word introduction, program and school | Home | Full name, profile initials, introduction, BSIT program, year level and school are present. Introduction length is checked by the build tests. | Replace the initials with an approved photo. |
 | Background, interests and hobbies, career aspirations, personal strengths | About | Education, location, technical interests, career goals, strengths and reflection are present. | Add genuine personal hobbies if supplied. |
 | Technical and soft skills | Skills | Technical skills are categorized. Problem-solving and teamwork have specific academic examples. | — |
@@ -16,14 +16,14 @@ Reviewed against the two-page STI College Legazpi **My Digital Portfolio** cours
 | Tailor to the position chosen for the cover letter and résumé | Home, About, Projects, résumé | The Software Engineer position guides the introduction, selected work and public résumé. | Review the public résumé revision. |
 | Professional appearance, legibility, organization and navigation | Site-wide | Semantic headings, sticky navigation, neutral palettes and responsive grids are implemented. | Repeat on the deployed site. |
 | High-quality imagery, appropriate language and academic decorum | Site-wide | Authentic project preview, initials graphic, and proofread project descriptions. No decorative animations or backgrounds interfere with reading. | Add a professional photo when approved. |
-| Test the submitted link in another browser or device | Deployment acceptance | Pending a live URL. | Perform the professor’s cross-browser or device check. |
+| Test the submitted link in another browser or device | Deployment acceptance | Verified the live URL in fresh Chromium and Firefox sessions. | Open the link on your own device before submitting. |
 | Submit as an individual through eLMS during pre-finals | Course submission | Assignment instructions identified. | Submit the verified link through eLMS. |
 
 ## Rubric readiness
 
 - **Content · 40 points.** Three relevant samples, a reflection, a sourced timeline and specific examples support the Software Engineer target. The photo, hobbies and formal achievements remain possible content gaps.
 - **Organization · 30 points.** Seven clearly labeled destinations connect personal background, technical evidence, experience and contact information. The sections keep academic experience and academic accomplishments easy to find.
-- **Presentation · 30 points.** The responsive static presentation supports light and dark themes and keyboard use. Public accessibility and the professor’s final link check remain unverified.
+- **Presentation · 30 points.** The responsive static presentation supports light and dark themes and keyboard use. Public accessibility was verified in Chromium and Firefox. The student can repeat the final link check before submission.
 
 ## Local verification
 
@@ -34,3 +34,7 @@ Reviewed against the two-page STI College Legazpi **My Digital Portfolio** cours
 - Lighthouse mobile measured Performance 98, Accessibility 100, Best Practices 100, and SEO 100. Desktop measured 100 in all four categories. Scores are from the local production build.
 - The production artifact excludes the courseware PDF, original résumé, private checklist, and Manito Health source. The one-page tagged public résumé PDF was reviewed for private contact fields.
 - Firefox passed a fresh-profile smoke test at 320, 390, and 1440 px, including the project anchor and refresh.
+
+## Production verification
+
+Published at https://sxnaa-sys.github.io/digital-portfolio/. Anonymous Chromium checks passed at 390 and 1440 px, covering the page, local assets, canonical metadata, and anchor refresh. Firefox checks passed at 320, 390, and 1440 px.

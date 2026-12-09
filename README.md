@@ -42,7 +42,7 @@ npm run build
 
 The intended repository is `sxnaa-sys/digital-portfolio`. With publication approval, push this standalone project on `main` and select **Settings → Pages → Build and deployment → GitHub Actions**. Run **Deploy portfolio to Pages** if needed after setup. The workflow uses the configured Pages URL for the canonical tag and sharing image. It uploads only `dist/`.
 
-**Verified production URL** · Pending publication. The intended address is https://sxnaa-sys.github.io/digital-portfolio/. After deployment, test it in a signed-out browser and on another browser or device before submitting through eLMS.
+**Verified production URL** · https://sxnaa-sys.github.io/digital-portfolio/. The site was checked while signed out in Chromium and Firefox. Submit this URL through eLMS.
 
 For a local production-style build with canonical metadata, use:
 
