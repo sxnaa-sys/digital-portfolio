@@ -1,0 +1,16 @@
+{
+  "name": "digital-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "npm run build && npm run preview",
+    "build": "node scripts/build.mjs",
+    "preview": "python3 -m http.server 4173 --bind 127.0.0.1 --directory dist",
+    "lint": "node --check src/theme.js && node --check src/main.js && node --check scripts/build.mjs && node --check scripts/site.test.mjs",
+    "test": "npm run build && node --test scripts/site.test.mjs"
+  }
+}

@@ -1,0 +1,9 @@
+dist/
+node_modules/
+.local/
+.env*
+*.zip
+test-results/
+playwright-report/
+*.pdf
+!/src/assets/resume/mark-ian-daguiso-resume.pdf
